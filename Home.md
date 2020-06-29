@@ -28,7 +28,8 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 |-------|---|
 |[CallListSize]()|Gets the size of the call list <br>___(public member function)___|
 
-|Modifiers||
+##### Modifiers
+|||
 |---------|---|
 |[(Destructor)]()|Clears the call list and removed itself from the mutex map <br>___(public member function)___|
 |[Hook]()|Hooks a method or function to the call list <br>___(public member function)___|
@@ -41,7 +42,8 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 |[UnhookMethods]()|Unhooks multiple methods from the call list <br>___(public member function)___|
 |[Clear]()|Clears all methods and functions from the call list <br>___(public member function)___|
 
-|Helper class'||
+##### Helper class'
+|||
 |-------------|---|
 |[Call]()|Container for method or function in call list <br>___(private class definition)___|
 |[CallHash]()|Hashing policy class for 'Call' type <br>___(private class definition)___|
@@ -49,7 +51,8 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 |[is_member_function_of]()|Contains member variable checking if a method is contained within a class <br>___(private class definition)___|
 |[parameter_equivalents]()|Contains member variable checking if a list of arguments is the same as the Event's function signature arguments <br>___(private class definition)___|
 
-|Helper functions||
+##### Helper functions
+|||
 |----------------|---|
 |[RemoveCluster]()|Removes a cluster by EVENT_HANDLE <br>___(private static member function)___|
 |[RemoveCall]()|Removes a method or function from call list <br>___(private static member function)___|
