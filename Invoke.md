@@ -1,5 +1,5 @@
 # Invoke
-#### Event<FunctionSignature, KeepOrder, Allacator>::___Invoke___
+#### Event<FunctionSignature, KeepOrder, Allocator>::___Invoke___
 
 -----
 
