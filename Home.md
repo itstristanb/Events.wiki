@@ -49,7 +49,7 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 ##### Helper class'
 |||
 |-------------|---|
-|[Call](https://github.com/BeOurQuest/Events/wiki/Call)|Container for method or function in call list <br>___(private class definition)___|
+|[Call](https://github.com/BeOurQuest/Events/wiki/Call)|Container for method or function in call list <br>___(public class definition)___|
 |[CallHash](https://github.com/BeOurQuest/Events/wiki/CallHash)|Hashing policy class for 'Call' type <br>___(private class definition)___|
 |[USet](https://github.com/BeOurQuest/Events/wiki/USet)|Wrapper around std::unordered_set to standardize the 'emplace_back' method <br>___(private class definition)___|
 |[is_member_function_of](https://github.com/BeOurQuest/Events/wiki/is_member_function_of)|Contains member variable checking if a method is contained within a class <br>___(private class definition)___|
