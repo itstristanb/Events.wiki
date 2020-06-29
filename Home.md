@@ -19,7 +19,8 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 
 #### Member functions
 
-|Interface||
+##### Interface
+|||
 |---------|---|
 |[Invoke]()| Goes through the call list, invoking each function <br>___(public member function)___|
 
