@@ -13,7 +13,7 @@ __`FunctionSignature`__ - Function signature to invoke. Must be of the form void
 
 __`KeepOrder`__ - Determines if the functions are invoked in the order they are hooked. Boost in performance if false. Defaulted as true.
 
-__`Allocator`__ - Allocator for the call list, used in hooking and unhooking functions. Must take type 'Call'. Internal mutex map not effected.
+__`Allocator`__ - Allocator for the call list, used in hooking and unhooking functions. Must take type 'Call\<FunctionSignature\>'. Internal mutex map not effected.
 
 #### Member types
 |Member type|Definition|
