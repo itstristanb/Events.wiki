@@ -1,7 +1,7 @@
 # Events
 __`Defined in <Events.hpp>`__  
 __`template<typename FunctionSignature, bool KeepOrder = true, typename Allacator = std::allocator<Call>> class Event;`__
-
+-----
 A quick and easy way to modulate reactions to events within a program.
 
 #### Template parameters
