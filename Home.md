@@ -1,9 +1,10 @@
 # Events
 __`Defined in <Events.hpp>`__  
-__`template<typename FunctionSignature, 
-            bool KeepOrder = true, 
-            typename Allacator = std::allocator<Call>> 
-   class Event;`__
+__template<  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; typename FunctionSignature,   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; bool KeepOrder = true,  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; typename Allacator = std::allocator<Call>  
+ \> class Event;__
 
 A quick and easy way to modulate reactions to events within a program.
 
