@@ -35,7 +35,12 @@ int main(void)
     Event<void(void)> event;
 
     // Hook
-    EVENT_HANDLE handle = event.HookFunctionCluster(function1, function2, [](){ std::cout << "lambda1" << std::endl; }, [](){ std::cout << "lambda2" << std::endl; });
+    EVENT_HANDLE handle = event.HookFunctionCluster(
+                                                    function1, 
+                                                    function2, 
+                                                    [](){ std::cout << "lambda1" << std::endl; }, 
+                                                    [](){ std::cout << "lambda2" << std::endl; }
+                                                   );
 
     // Invoke
     event.Invoke();
