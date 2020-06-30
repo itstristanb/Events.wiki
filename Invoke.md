@@ -47,13 +47,19 @@ int main(void)
     // Hook
     event.Hook(obj, &object::method);
     event.Hook(function);
-    event.Hook([](int val) {
+    EVENT_HANDLE handle = event.Hook([](int val) {
         std::cout << "Value for lambda is " << val << std::endl;
     });
 
     // Invoke
     event.Invoke(123);
 
+
+    // Unhook
+    event.UnhookClass(obj);
+    event.Unhook(handle);
+    event.Unhook(function);
+    
     return 0;
 }
 ```
