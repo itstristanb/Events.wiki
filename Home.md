@@ -41,7 +41,7 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 |[Hook](https://github.com/BeOurQuest/Events/wiki/Hook)|Hooks a method or function to the call list <br>___(public member function)___|
 |[HookFunctionCluster](https://github.com/BeOurQuest/Events/wiki/HookFunctionCluster)|Hooks multiple functions to the call list <br>___(public member function)___|
 |[HookMethodCluster](https://github.com/BeOurQuest/Events/wiki/HookMethodCluster)|Hooks multiple methods to the call list <br>___(public member function)___|
-|[Unhook](https://github.com/BeOurQuest/Events/wiki/Unhook)|Unhooks a function from the call list ___(public member function)___|
+|[Unhook](https://github.com/BeOurQuest/Events/wiki/Unhook)|Unhooks a function from the call list <br>___(public member function)___|
 |[UnhookCluster](https://github.com/BeOurQuest/Events/wiki/UnhookCluster)|Unhooks a cluster functions from the call list hooked by one of the 'Cluster' member functions <br>___(public member function)___|
 |[UnhookClass](https://github.com/BeOurQuest/Events/wiki/UnhookClass)|Unhooks all methods from the call list of the class hooked <br>___(public member function)___|
 |[UnhookFunctions](https://github.com/BeOurQuest/Events/wiki/UnhookFunctions)|Unhooks multiple functions from the call list <br>___(public member function)___|
