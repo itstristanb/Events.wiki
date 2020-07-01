@@ -4,7 +4,7 @@
 -----
 
 __template<typename C, typename ...Fns>  
-  [[nodiscard\]\] EVENT_HANDLE HookMethodCluster(C &class_ref, Fns... func_ptrs);__
+  [ [ nodiscard \] \] EVENT_HANDLE HookMethodCluster(C &class_ref, Fns... func_ptrs);__
 
 Hooks N number of methods to the call list
 
