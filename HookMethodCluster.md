@@ -17,7 +17,7 @@ __`func_ptrs`__ - List of addresses to non-static member functions to be hooked
 An EVENT_HANDLE to the corresponding hooked non-static member functions
 
 ##### Complexity
-O(N) where N is the number of lambdas and or functions being hooked
+O(N) where N is the number of non-static member functions being hooked
 
 ##### Notes
 Non-static member functions hooked by this function must be unhooked using [UnhookCluster](https://github.com/BeOurQuest/Events/wiki/UnhookCluster).  
