@@ -3,7 +3,7 @@
 
 -----
 
-__template\<typename C\>
+__template\<typename C\>  
   void UnhookClass(C &class_ref);__
 
 Unhooks all methods from the object __`class_ref`__ that have been hooked by this event
