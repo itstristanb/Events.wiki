@@ -9,7 +9,8 @@ __template\<typename C, typename ...Fns\>
 Removes multiple functions from the call list
 
 ##### Parameters
-__`class_ref`__ - Reference to the object containing the methods to unhook
+__`class_ref`__ - Reference to the object containing the methods to unhook  
+
 __`func_ptrs`__ - Address of the methods contained within the class `class_ref` to unhook
 
 ##### Return value
