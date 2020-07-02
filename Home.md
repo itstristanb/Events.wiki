@@ -30,7 +30,8 @@ __`Allocator`__ - Allocator for the call list, used in hooking and unhooking fun
 |---------|---|
 |[Invoke](https://github.com/BeOurQuest/Events/wiki/Invoke)| Goes through the call list, invoking each function <br>___(public member function)___|
 
-|Capacity||
+##### Capacity
+|||
 |-------|---|
 |[CallListSize](https://github.com/BeOurQuest/Events/wiki/CallListSize)|Gets the size of the call list <br>___(public member function)___|
 
