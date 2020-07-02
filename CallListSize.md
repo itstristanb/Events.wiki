@@ -8,7 +8,7 @@ __[ [ nodiscard \] \] size_t CallListSize() const;__
 Gets the current size of the call list
 
 ##### Parameters
-N/A
+(none)
 
 ##### Return value
 Size of the call list
