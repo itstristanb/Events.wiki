@@ -4,10 +4,10 @@
 -----
 
 __template\<typename Fn\>  
-  EVENT_HANDLE Hook(Fn &&func_ptr)__
+  EVENT_HANDLE Hook(Fn &&func_ptr);__
   
 __template\<typename C, typename Fn\>  
-  EVENT_HANDLE Hook(C &class_ref, Fn func_ptr)__
+  EVENT_HANDLE Hook(C &class_ref, Fn func_ptr);__
 
 Hooks a method or function to the event to be invoked
 
