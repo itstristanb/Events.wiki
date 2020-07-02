@@ -3,7 +3,7 @@
 
 -----
 
-__template\<typename C, typename ...Fns\>
+__template\<typename C, typename ...Fns\>  
   void UnhookMethods(C &class_ref, Fns ...func_ptrs);__
 
 Removes multiple functions from the call list
